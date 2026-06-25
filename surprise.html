@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday Murgi ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;500;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body class="surprise-page">
+
+    <!-- Floating Balloons -->
+    <div id="balloons"></div>
+
+    <!-- Stars -->
+    <div class="stars"></div>
+
+    <!-- Floating Hearts -->
+    <div id="hearts"></div>
+
+    <!-- Confetti -->
+    <canvas id="confetti"></canvas>
+
+    <!-- Fireworks -->
+    <canvas id="fireworks"></canvas>
+
+    <!-- Background Music -->
+    <audio id="birthdayMusic" autoplay loop>
+        <source src="assets/birthday.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="main">
+
+        <h1 class="happy">
+
+            🎉 Happy Birthday 🎉
+
+        </h1>
+
+        <h2 class="name">
+
+            My Cutest Murgi 🐔❤️
+
+            <br>
+
+            <span>Shree</span>
+
+        </h2>
+
+        <img src="assets/hen.gif" class="hen" alt="Cute Hen">
+
+        <div class="message-box">
+
+            <p class="quote active">
+
+                💖 Today the world celebrates someone truly wonderful.
+
+            </p>
+
+            <p class="quote">
+
+                🌸 Your smile makes every day brighter.
+
+            </p>
+
+            <p class="quote">
+
+                ✨ Keep shining, laughing and chasing your dreams.
+
+            </p>
+
+            <p class="quote">
+
+                🌈 May every wish you make today come true.
+
+            </p>
+
+            <p class="quote">
+
+                💕 May your life always be filled with happiness,
+                love, success and endless laughter.
+
+            </p>
+
+            <p class="quote">
+
+                🥳 I hope this year brings you beautiful memories,
+                exciting adventures and countless reasons to smile.
+
+            </p>
+
+            <p class="quote">
+
+                ❤️ Thank you for being the sweetest sister anyone
+                could ever ask for.
+
+            </p>
+
+            <p class="quote">
+
+                🐔 You'll always be my favourite Murgi.
+
+            </p>
+
+            <p class="quote">
+
+                🎂 Eat lots of cake...
+                laugh a little louder...
+                smile a little brighter...
+                and never stop being YOU!
+
+            </p>
+
+            <p class="quote">
+
+                ❤️ HAPPY BIRTHDAY SHREE ❤️
+
+            </p>
+
+        </div>
+
+        <div class="gift-box" id="giftBox">
+
+            🎁
+
+        </div>
+
+        <div id="giftMessage">
+
+            <h2>
+
+                Surprise ❤️
+
+            </h2>
+
+            <p>
+
+                Dear Shree,
+
+            </p>
+
+            <p>
+
+                I just wanted to remind you how special you are.
+
+            </p>
+
+            <p>
+
+                Thank you for every smile,
+                every laugh,
+                every memory,
+                and for simply being YOU.
+
+            </p>
+
+            <p>
+
+                I pray that your life is always filled with happiness,
+                good health,
+                success,
+                peace,
+                and lots of love.
+
+            </p>
+
+            <p>
+
+                Keep smiling forever...
+
+            </p>
+
+            <h2>
+
+                ❤️ Happy Birthday My Cute Murgi 🐔 ❤️
+
+            </h2>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+    <script>
+
+        const quotes = document.querySelectorAll(".quote");
+
+        let current = 0;
+
+        setInterval(() => {
+
+            quotes[current].classList.remove("active");
+
+            current++;
+
+            if (current >= quotes.length)
+                current = 0;
+
+            quotes[current].classList.add("active");
+
+        }, 3500);
+
+        const surpriseGift = document.getElementById("giftBox");
+
+        const surpriseMsg = document.getElementById("giftMessage");
+
+        surpriseGift.addEventListener("click", () => {
+
+            surpriseMsg.style.display = "block";
+
+            surpriseGift.style.transform = "scale(1.3) rotate(20deg)";
+
+        });
+
+    </script>
+
+</body>
+
+</html>
